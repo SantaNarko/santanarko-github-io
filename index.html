@@ -113,225 +113,107 @@ svg{display:block;width:100%;height:auto}
 #work{padding:clamp(56px,8vw,110px) 0 0}
 .sec-h{font-size:clamp(32px,4.6vw,48px);line-height:1.08;letter-spacing:-.025em;font-weight:700;margin:0 0 10px;text-wrap:balance}
 .sec-p{color:var(--sub);font-size:19px;margin:0 0 32px;max-width:38em}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.tile{background:var(--tile);border-radius:28px;padding:32px 32px 0;display:flex;flex-direction:column;overflow:hidden;transition:transform .3s ease}
-.tile:hover{transform:scale(1.01)}
-.tile.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px;align-items:center;padding:40px 0 40px 40px}
-.tile.wide .art{margin:0}
+.feat{background:var(--tile);border-radius:28px;padding:clamp(24px,4vw,48px);margin-bottom:20px}
+.feat-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(20px,4vw,48px);align-items:center}
+.feat h3{font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.025em;margin:0 0 10px;font-weight:700}
+.feat .lead{font-size:19px;color:var(--sub);margin:0 0 16px}
+.shot{border-radius:16px;overflow:hidden;box-shadow:0 1px 0 var(--line),0 18px 40px -18px rgba(0,0,0,.35);background:#000}
+.shot img{display:block;width:100%;height:auto}
+.shots{display:grid;gap:14px}
+.shots .pill{background:transparent;box-shadow:none;border-radius:0}
+.shots .pill img{width:auto;max-width:100%;height:44px;margin:0 auto}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.stack li{font-size:13px;font-weight:500;padding:4px 11px;border-radius:980px;background:var(--bg);border:1px solid var(--line);white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:clamp(24px,3.5vw,40px);padding-top:clamp(20px,3vw,32px);border-top:1px solid var(--line)}
+.cols h4{font-size:17px;margin:0 0 6px;font-weight:600;color:var(--c)}
+.cols p{margin:0;font-size:16px;color:var(--sub)}
 .chip{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:980px;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c);margin-bottom:12px}
-.tile h3{font-size:clamp(26px,3vw,34px);line-height:1.1;letter-spacing:-.02em;margin:0 0 8px;font-weight:700}
-.tile p{margin:0 0 12px;color:var(--sub);font-size:17px}
-.tile ul{margin:0 0 14px;padding:0;list-style:none;font-size:15px;color:var(--sub)}
-.tile li{padding:3px 0}.tile li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--c);margin:0 10px 2px 0}
 .links{display:flex;gap:20px;flex-wrap:wrap;font-size:17px}
-.links a{white-space:nowrap}.soon{color:var(--sub);font-size:15px}.links a::after{content:" ›"}
-.art{margin:24px -32px 0;margin-top:auto;padding-top:24px}
-.tile:not(.wide) .art svg{max-height:240px}
-@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr)}.tile.wide{grid-template-columns:minmax(0,1fr);padding:32px 32px 0}.tile.wide .art{margin:0 -32px}}
-@media(max-width:420px){.tile,.tile.wide{padding:26px 22px 0;border-radius:22px}.art,.tile.wide .art{margin-left:-22px;margin-right:-22px}}
+.links a{white-space:nowrap}.links a::after{content:" ›"}.soon{color:var(--sub);font-size:15px}
+.other-h{font-size:clamp(26px,3.4vw,34px);letter-spacing:-.02em;margin:clamp(48px,7vw,80px) 0 18px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--tile);border-radius:22px;padding:24px;display:flex;flex-direction:column}
+.card h3{font-size:22px;letter-spacing:-.015em;margin:0 0 6px}
+.card p{margin:0 0 12px;color:var(--sub);font-size:15px;flex:1}
+.card .stack{margin-bottom:14px}.card .stack li{font-size:12px;padding:3px 9px}
+.card .links{font-size:15px;gap:14px}
+.card .cover{border-radius:12px;overflow:hidden;margin:-4px 0 14px}.card .cover img{display:block;width:100%;height:auto}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.feat-top{grid-template-columns:minmax(0,1fr)}.feat-top .shots{order:-1}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="work" class="wrap">
-  <h2 class="sec-h">Projects</h2>
-  <p class="sec-p">Everything here is open source. Most projects have a release you can download from GitHub and try right away.</p>
+  <h2 class="sec-h">Featured projects</h2>
+  <p class="sec-p">Three projects that are finished, released and used. Each one is open source, with downloads on GitHub.</p>
 
-  <div class="grid">
-
-    <article class="tile wide" style="--c:#0071e3">
+  <article class="feat" style="--c:#0071e3">
+    <div class="feat-top">
       <div>
-        <span class="chip">v1 released</span>
+        <span class="chip">v1.0.2 · Windows, Mac, Linux</span>
         <h3>Nova Studio</h3>
-        <p>An Xcode-like IDE for Windows, Linux and Mac. Glass design, fully customizable, built for everyone.</p>
-        <ul><li>Builds apps for many operating systems</li><li>Cloud build on GitHub Actions makes iPhone .ipa files, even from Windows</li><li>MIT license</li></ul>
-        <div class="links"><a href="https://github.com/SantaNarko/nova-studio">View on GitHub</a><a href="https://github.com/SantaNarko/nova-studio/releases">Download</a></div>
+        <p class="lead">An Xcode-like IDE that builds iPhone, Android, Windows, Mac, Linux and web apps from one place, even on a Windows PC.</p>
+        <ul class="stack"><li>Electron</li><li>JavaScript</li><li>Monaco Editor</li><li>Capacitor</li><li>GitHub Actions</li><li>NSIS</li></ul>
+        <div class="links"><a href="https://github.com/SantaNarko/nova-studio">View on GitHub</a><a href="https://github.com/SantaNarko/nova-studio/releases/latest">Download</a></div>
       </div>
-      <div class="art" aria-hidden="true"><svg viewBox="0 0 560 360">
-        <defs><linearGradient id="ng" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ac8fa"/><stop offset="1" stop-color="#0040dd"/></linearGradient></defs>
-        <rect x="20" y="20" width="540" height="340" rx="18" fill="url(#ng)"/>
-        <rect x="44" y="44" width="500" height="300" rx="14" fill="#fff" opacity=".78"/>
-        <circle cx="64" cy="62" r="6" fill="#ff5f57"/><circle cx="84" cy="62" r="6" fill="#febc2e"/><circle cx="104" cy="62" r="6" fill="#28c840"/>
-        <rect x="44" y="80" width="120" height="264" fill="#fff" opacity=".5"/>
-        <g fill="#1d1d1f" opacity=".45"><rect x="60" y="100" width="80" height="8" rx="4"/><rect x="60" y="122" width="64" height="8" rx="4"/><rect x="60" y="144" width="90" height="8" rx="4"/><rect x="60" y="166" width="70" height="8" rx="4"/></g>
-        <g><rect x="184" y="100" width="110" height="9" rx="4.5" fill="#af52de"/><rect x="302" y="100" width="80" height="9" rx="4.5" fill="#8e8e93"/><rect x="200" y="122" width="60" height="9" rx="4.5" fill="#0071e3"/><rect x="268" y="122" width="120" height="9" rx="4.5" fill="#8e8e93"/><rect x="200" y="144" width="150" height="9" rx="4.5" fill="#ff9500"/><rect x="216" y="166" width="90" height="9" rx="4.5" fill="#8e8e93"/><rect x="314" y="166" width="50" height="9" rx="4.5" fill="#34c759"/><rect x="184" y="188" width="30" height="9" rx="4.5" fill="#af52de"/></g>
-        <rect x="184" y="290" width="120" height="34" rx="17" fill="#0071e3"/><text x="244" y="312" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="600" fill="#fff">Build .ipa</text>
-        <rect x="414" y="96" width="108" height="220" rx="22" fill="#1d1d1f"/><rect x="421" y="103" width="94" height="206" rx="16" fill="#f2f2f7"/>
-        <rect x="433" y="126" width="70" height="44" rx="10" fill="#0071e3" opacity=".85"/><rect x="433" y="180" width="70" height="10" rx="5" fill="#c7c7cc"/><rect x="433" y="198" width="50" height="10" rx="5" fill="#c7c7cc"/><rect x="433" y="226" width="70" height="30" rx="8" fill="#34c759" opacity=".8"/>
-      </svg></div>
-    </article>
+      <div class="shots"><div class="shot"><img src="assets/nova-studio.jpg" width="1456" height="762" alt="Nova Studio editing the Pigiau app, with a live iPhone preview" loading="lazy"></div></div>
+    </div>
+    <div class="cols">
+      <div><h4>The problem</h4><p>Xcode only runs on a Mac, and Android Studio is heavy. I wanted one simple tool where anyone can write or visually design an app and get an installable file for any system.</p></div>
+      <div><h4>How it works</h4><p>An Electron desktop app with the VS Code editor engine (Monaco), a drag-and-drop designer, live phone previews and built-in Git. Builds run locally or in the cloud.</p></div>
+      <div><h4>Hardest part</h4><p>iPhone apps can't be built on Windows. Nova Studio creates a GitHub repository for each app and builds the .ipa on GitHub's Mac machines. Old Macs from High Sierra needed a separate build on an older Electron.</p></div>
+    </div>
+  </article>
 
-    <article class="tile" style="--c:#ff9500">
-      <span class="chip">v1.0.0 released</span>
-      <h3>Islet</h3>
-      <p>A Dynamic Island for Windows. Music with synced lyrics, weather, quick links, screenshot with text recognition and a volume wheel.</p>
-      <div class="links"><a href="https://github.com/SantaNarko/Islet-WinIsland">View on GitHub</a><a href="https://github.com/SantaNarko/Islet-WinIsland/releases">Download</a></div>
-      <div class="art" aria-hidden="true"><svg viewBox="0 0 400 220">
-        <rect x="0" y="0" width="400" height="220" fill="#ff9500" opacity=".14"/>
-        <rect x="60" y="54" width="280" height="96" rx="48" fill="#000"/>
-        <rect x="80" y="72" width="60" height="60" rx="14" fill="#ff9f0a"/><circle cx="110" cy="102" r="12" fill="#fff" opacity=".85"/>
-        <text x="156" y="96" font-family="Inter,sans-serif" font-size="15" font-weight="600" fill="#fff">Now playing</text>
-        <text x="156" y="118" font-family="Inter,sans-serif" font-size="12" fill="#a1a1a6">lyrics in sync</text>
-        <g fill="#30d158"><rect x="276" y="92" width="5" height="20" rx="2.5"/><rect x="286" y="84" width="5" height="36" rx="2.5"/><rect x="296" y="90" width="5" height="24" rx="2.5"/><rect x="306" y="80" width="5" height="44" rx="2.5"/><rect x="316" y="92" width="5" height="20" rx="2.5"/></g>
-        <rect x="0" y="190" width="400" height="30" fill="#ff9500" opacity=".1"/>
-      </svg></div>
-    </article>
-
-    <article class="tile" style="--c:#ff6a00">
-      <span class="chip">On hold</span>
-      <h3>Amber</h3>
-      <p>A Mac-style desktop for Windows, and AmberOS, a Linux system that boots from USB. Dock, menu bar, search, own settings and files app.</p>
-      <div class="links"><span class="soon">Coming to GitHub soon</span></div>
-      <div class="art" aria-hidden="true"><svg viewBox="0 0 400 220">
-        <defs><linearGradient id="ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc35a"/><stop offset="1" stop-color="#e2561f"/></linearGradient></defs>
-        <rect width="400" height="220" fill="url(#ag)"/>
-        <rect width="400" height="20" fill="#fff" opacity=".35"/>
-        <path d="M18 5c3 0 5 4 5 7s-2 5-5 5-5-2-5-5 2-7 5-7z" fill="#1d1d1f"/>
-        <rect x="90" y="40" width="220" height="110" rx="12" fill="#fff" opacity=".7"/>
-        <rect x="110" y="62" width="180" height="26" rx="13" fill="#fff"/><circle cx="126" cy="75" r="6" fill="none" stroke="#8e8e93" stroke-width="2"/><rect x="140" y="71" width="90" height="8" rx="4" fill="#c7c7cc"/>
-        <rect x="110" y="100" width="120" height="8" rx="4" fill="#1d1d1f" opacity=".4"/><rect x="110" y="118" width="90" height="8" rx="4" fill="#1d1d1f" opacity=".25"/>
-        <rect x="90" y="166" width="220" height="44" rx="14" fill="#fff" opacity=".45"/>
-        <g><rect x="102" y="174" width="28" height="28" rx="8" fill="#0a84ff"/><rect x="138" y="174" width="28" height="28" rx="8" fill="#34c759"/><rect x="174" y="174" width="28" height="28" rx="8" fill="#1d1d1f"/><rect x="210" y="174" width="28" height="28" rx="8" fill="#ff375f"/><rect x="246" y="174" width="28" height="28" rx="8" fill="#bf5af2"/><rect x="282" y="174" width="16" height="28" rx="6" fill="#fff" opacity=".6"/></g>
-      </svg></div>
-    </article>
-
-    <article class="tile" style="--c:#28a745">
-      <span class="chip">Released</span>
-      <h3>Pigiau</h3>
-      <p>Find the cheapest Lithuanian supermarket for your shopping list: Lidl, Maxima, Rimi, Iki, Norfa and more. For Windows, Mac and Android.</p>
-      <div class="links"><a href="https://github.com/SantaNarko/pigiau">View on GitHub</a><a href="https://github.com/SantaNarko/pigiau/releases/latest">Download</a></div>
-      <div class="art" aria-hidden="true"><svg viewBox="0 0 400 220">
-        <rect width="400" height="220" fill="#34c759" opacity=".13"/>
-        <rect x="140" y="20" width="120" height="230" rx="24" fill="#1d1d1f"/><rect x="147" y="27" width="106" height="220" rx="18" fill="#fff"/>
-        <text x="160" y="56" font-family="Inter,sans-serif" font-size="14" font-weight="700" fill="#1d1d1f">Milk 1 l</text>
-        <g font-family="Inter,sans-serif" font-size="10" fill="#1d1d1f"><text x="160" y="82">Lidl</text><text x="160" y="106">Maxima</text><text x="160" y="130">Rimi</text><text x="160" y="154">Iki</text><text x="160" y="178">Norfa</text></g>
-        <rect x="200" y="73" width="42" height="12" rx="6" fill="#34c759"/><rect x="200" y="97" width="36" height="12" rx="6" fill="#d1d1d6"/><rect x="200" y="121" width="30" height="12" rx="6" fill="#d1d1d6"/><rect x="200" y="145" width="38" height="12" rx="6" fill="#d1d1d6"/><rect x="200" y="169" width="26" height="12" rx="6" fill="#d1d1d6"/>
-        <text x="48" y="120" font-family="Inter,sans-serif" font-size="44" font-weight="700" fill="#28a745">€</text>
-      </svg></div>
-    </article>
-
-    <article class="tile" style="--c:#c1272d">
-      <span class="chip">Released</span>
-      <h3>LithuaniaTV</h3>
-      <p>Watch Lithuanian TV and listen to Lithuanian radio in your browser: LRT, Delfi TV, M-1, Power Hit Radio and more. No sign-up, no ads.</p>
-      <div class="links"><a href="https://github.com/SantaNarko/LithuaniaTV">View on GitHub</a><a href="https://github.com/SantaNarko/LithuaniaTV/releases/latest">Download</a></div>
-      <div class="art" aria-hidden="true"><svg viewBox="0 0 400 220">
-        <rect width="400" height="220" fill="#c1272d" opacity=".1"/>
-        <rect x="80" y="26" width="240" height="150" rx="14" fill="#1d1d1f"/>
-        <clipPath id="tv"><rect x="90" y="36" width="220" height="130" rx="8"/></clipPath>
-        <g clip-path="url(#tv)"><rect x="90" y="36" width="220" height="44" fill="#fdb913"/><rect x="90" y="80" width="220" height="43" fill="#006a44"/><rect x="90" y="123" width="220" height="43" fill="#c1272d"/></g>
-        <circle cx="200" cy="101" r="22" fill="#fff" opacity=".9"/><path d="M193 89l18 12-18 12z" fill="#1d1d1f"/>
-        <rect x="170" y="176" width="60" height="14" fill="#1d1d1f"/><rect x="140" y="190" width="120" height="8" rx="4" fill="#1d1d1f"/>
-      </svg></div>
-    </article>
-
-    <article class="tile" style="--c:#5e5ce6">
-      <span class="chip">On air 24/7</span>
-      <h3>10 FM</h3>
-      <p>My own internet radio station. AI and royalty-free music, with news from LRT and the weather read out automatically.</p>
-      <div class="links"><span class="soon">Coming to GitHub soon</span></div>
-      <div class="art" aria-hidden="true"><svg viewBox="0 0 400 220">
-        <rect width="400" height="220" fill="#5e5ce6" opacity=".12"/>
-        <rect x="50" y="40" width="300" height="150" rx="22" fill="#1d1d1f"/>
-        <rect x="70" y="60" width="160" height="56" rx="10" fill="#2c2c2e"/>
-        <g stroke="#8e8e93" stroke-width="2"><path d="M80 104v8M92 106v6M104 104v8M116 106v6M128 104v8M140 106v6M152 104v8M164 106v6M176 104v8M188 106v6M200 104v8M212 106v6"/></g>
-        <path d="M150 66v46" stroke="#ff375f" stroke-width="3"/>
-        <text x="84" y="92" font-family="Inter,sans-serif" font-size="20" font-weight="700" fill="#fff">10 FM</text>
-        <circle cx="292" cy="102" r="34" fill="#3a3a3c"/><circle cx="292" cy="102" r="24" fill="#5e5ce6"/><path d="M292 82v12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-        <g fill="#3a3a3c"><circle cx="82" cy="150" r="5"/><circle cx="100" cy="150" r="5"/><circle cx="118" cy="150" r="5"/><circle cx="136" cy="150" r="5"/><circle cx="154" cy="150" r="5"/><circle cx="172" cy="150" r="5"/><circle cx="190" cy="150" r="5"/><circle cx="208" cy="150" r="5"/></g>
-        <circle cx="330" cy="58" r="5" fill="#ff375f"/>
-      </svg></div>
-    </article>
-
-    <article class="tile" style="--c:#0a84ff">
-      <span class="chip">Released</span>
-      <h3>Bridge</h3>
-      <p>Share your screen and control another computer over the internet, with full mouse and keyboard. Same app on both sides, for Windows and Mac.</p>
-      <div class="links"><a href="https://github.com/SantaNarko/bridge">View on GitHub</a><a href="https://github.com/SantaNarko/bridge/releases/latest">Download</a></div>
-      <div class="art" aria-hidden="true"><svg viewBox="0 0 400 220">
-        <rect width="400" height="220" fill="#0a84ff" opacity=".1"/>
-        <rect x="30" y="50" width="140" height="96" rx="10" fill="#1d1d1f"/><rect x="38" y="58" width="124" height="80" rx="4" fill="#0a84ff"/>
-        <rect x="88" y="146" width="24" height="22" fill="#a1a1a6"/><rect x="70" y="166" width="60" height="6" rx="3" fill="#a1a1a6"/>
-        <rect x="230" y="50" width="140" height="96" rx="10" fill="#1d1d1f"/><rect x="238" y="58" width="124" height="80" rx="4" fill="#0a84ff"/>
-        <rect x="216" y="146" width="168" height="10" rx="4" fill="#a1a1a6"/>
-        <path d="M96 84l14 34 5-14 14-5z" fill="#fff"/><path d="M296 84l14 34 5-14 14-5z" fill="#fff"/>
-        <path d="M176 92h48" stroke="#0a84ff" stroke-width="4" stroke-dasharray="6 6" stroke-linecap="round"/><path d="M216 84l10 8-10 8" fill="none" stroke="#0a84ff" stroke-width="4" stroke-linecap="round"/>
-      </svg></div>
-    </article>
-
-    <article class="tile" style="--c:#30b0c7">
-      <span class="chip">Released</span>
-      <h3>Wave</h3>
-      <p>A free, simple music player in the browser. Add songs from your computer or phone; they stay on your device. No account, no ads.</p>
-      <div class="links"><a href="https://github.com/SantaNarko/Wave">View on GitHub</a><a href="https://github.com/SantaNarko/Wave/releases/latest">Download</a></div>
-      <div class="art" aria-hidden="true"><svg viewBox="0 0 400 220">
-        <rect width="400" height="220" fill="#30b0c7" opacity=".12"/>
-        <rect x="70" y="40" width="260" height="140" rx="20" fill="#1d1d1f"/>
-        <g fill="none" stroke-width="4" stroke-linecap="round"><path d="M96 110c18-30 36 30 54 0s36 30 54 0 36 30 54 0 36 30 46 10" stroke="#30b0c7"/><path d="M96 122c18-20 36 20 54 0s36 20 54 0 36 20 54 0 36 20 46 6" stroke="#64d2ff" opacity=".5"/></g>
-        <circle cx="200" cy="158" r="12" fill="#30b0c7"/><path d="M196 151l10 7-10 7z" fill="#fff"/>
-        <path d="M168 152v12l-9-6zM232 152v12l9-6z" fill="#8e8e93"/>
-        <rect x="96" y="60" width="90" height="8" rx="4" fill="#fff" opacity=".8"/><rect x="96" y="76" width="60" height="6" rx="3" fill="#8e8e93"/>
-      </svg></div>
-    </article>
-
-    <article class="tile" style="--c:#e0115f">
-      <span class="chip">Fan project</span>
-      <h3>Depeche Mode Radio</h3>
-      <p>Non-stop Depeche Mode in the browser, 24/7, with a browser for every studio album and its tracks.</p>
-      <div class="links"><a href="https://github.com/SantaNarko/Depechemoderadio">View on GitHub</a><a href="https://github.com/SantaNarko/Depechemoderadio/releases/latest">Download</a></div>
-      <div class="art" aria-hidden="true"><svg viewBox="0 0 400 220">
-        <rect width="400" height="220" fill="#1d1d1f"/>
-        <circle cx="200" cy="110" r="74" fill="#000"/><g fill="none" stroke="#2c2c2e" stroke-width="2"><circle cx="200" cy="110" r="64"/><circle cx="200" cy="110" r="52"/><circle cx="200" cy="110" r="40"/></g>
-        <circle cx="200" cy="110" r="22" fill="#e0115f"/><circle cx="200" cy="110" r="4" fill="#000"/>
-        <g fill="#e0115f"><rect x="310" y="120" width="8" height="40" rx="3"/><rect x="324" y="96" width="8" height="64" rx="3"/><rect x="338" y="110" width="8" height="50" rx="3"/><rect x="52" y="104" width="8" height="56" rx="3"/><rect x="66" y="124" width="8" height="36" rx="3"/><rect x="80" y="92" width="8" height="68" rx="3"/></g>
-      </svg></div>
-    </article>
-
-    <article class="tile" style="--c:#bf5af2">
-      <span class="chip">Complete, 4 volumes</span>
-      <h3>Room 404</h3>
-      <p>An anime-style light novel: academy action and horror in Japan. Written in Lithuanian as "404 kambarys" and translated into English, with its own reader app in English and Lithuanian.</p>
-      <div class="links"><a href="https://github.com/SantaNarko/room-404">View on GitHub</a><a href="https://github.com/SantaNarko/room-404/releases/latest">Download the reader</a></div>
-      <div class="art" aria-hidden="true"><svg viewBox="0 0 400 220">
-        <rect width="400" height="220" fill="#bf5af2" opacity=".12"/>
-        <g transform="rotate(-6 200 120)"><rect x="136" y="26" width="128" height="180" rx="6" fill="#1c1030"/><rect x="136" y="26" width="10" height="180" fill="#000" opacity=".35"/>
-        <rect x="172" y="70" width="60" height="96" rx="3" fill="#2d1a4a" stroke="#bf5af2" stroke-width="2"/><circle cx="222" cy="120" r="3" fill="#ffd60a"/>
-        <text x="202" y="60" text-anchor="middle" font-family="Inter,sans-serif" font-size="26" font-weight="700" fill="#fff">404</text>
-        <rect x="174" y="160" width="56" height="6" fill="#ffd60a" opacity=".5"/></g>
-      </svg></div>
-    </article>
-
-    <article class="tile" style="--c:#ff2d55">
-      <span class="chip">YouTube</span>
-      <h3>Intelligent Stories</h3>
-      <p>My YouTube channel for short films and stories made with AI.</p>
-      <div class="links"><a href="https://www.youtube.com/results?search_query=Intelligent+Stories">Find on YouTube</a></div>
-      <div class="art" aria-hidden="true"><svg viewBox="0 0 400 220">
-        <rect width="400" height="220" fill="#ff2d55" opacity=".1"/>
-        <rect x="90" y="40" width="220" height="130" rx="16" fill="#1d1d1f"/>
-        <rect x="90" y="150" width="220" height="20" fill="#2c2c2e"/><rect x="100" y="158" width="120" height="4" rx="2" fill="#ff2d55"/><rect x="220" y="158" width="80" height="4" rx="2" fill="#636366"/>
-        <rect x="170" y="70" width="60" height="42" rx="12" fill="#ff2d55"/><path d="M193 80l16 11-16 11z" fill="#fff"/>
-        <path d="M330 52l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#ffd60a"/><path d="M66 140l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#ffd60a"/>
-      </svg></div>
-    </article>
-
-    <article class="tile wide" style="--c:#ff9f0a">
+  <article class="feat" style="--c:#0a84ff">
+    <div class="feat-top">
       <div>
-      <span class="chip">In development</span>
-      <h3>Transport simulator</h3>
-      <p>A game in the spirit of Euro Truck Simulator, set in Europe, with trucks, cars, buses, ships and planes. Built in Godot 4.</p>
-      <div class="links"><span class="soon">Coming to GitHub soon</span></div>
+        <span class="chip">v1.0.2 · Windows and Mac</span>
+        <h3>Bridge</h3>
+        <p class="lead">Share your screen and fully control another computer over the internet. The same app runs on both sides.</p>
+        <ul class="stack"><li>Electron</li><li>WebRTC</li><li>PeerJS</li><li>nut.js</li><li>Python + Quartz</li><li>GitHub Actions</li></ul>
+        <div class="links"><a href="https://github.com/SantaNarko/bridge">View on GitHub</a><a href="https://github.com/SantaNarko/bridge/releases/latest">Download</a></div>
       </div>
-      <div class="art" aria-hidden="true"><svg viewBox="0 0 400 220">
-        <rect width="400" height="220" fill="#64d2ff" opacity=".2"/>
-        <path d="M0 150 C80 120 160 140 220 128 S340 110 400 124 V220 H0Z" fill="#34c759" opacity=".35"/>
-        <rect x="0" y="168" width="400" height="52" fill="#3a3a3c"/>
-        <g fill="#fff"><rect x="10" y="192" width="40" height="5" rx="2"/><rect x="90" y="192" width="40" height="5" rx="2"/><rect x="170" y="192" width="40" height="5" rx="2"/><rect x="250" y="192" width="40" height="5" rx="2"/><rect x="330" y="192" width="40" height="5" rx="2"/></g>
-        <rect x="80" y="96" width="170" height="70" rx="6" fill="#f2f2f7"/><rect x="80" y="96" width="170" height="14" rx="4" fill="#ff9f0a"/>
-        <path d="M256 166V110h40l26 28v28z" fill="#ff9f0a"/><path d="M266 118h26l18 20h-44z" fill="#64d2ff"/>
-        <g fill="#1d1d1f"><circle cx="112" cy="170" r="13"/><circle cx="146" cy="170" r="13"/><circle cx="300" cy="170" r="13"/></g>
-        <g fill="#8e8e93"><circle cx="112" cy="170" r="5"/><circle cx="146" cy="170" r="5"/><circle cx="300" cy="170" r="5"/></g>
-        <path d="M300 40l30 6 20-6-20 6-6 14-4-14z" fill="#fff"/>
-      </svg></div>
-    </article>
+      <div class="shots"><div class="shot"><img src="assets/bridge-home.png" width="1100" height="720" alt="Bridge home screen with this computer's ID and password, and a form to connect to another computer" loading="lazy"></div></div>
+    </div>
+    <div class="cols">
+      <div><h4>The problem</h4><p>I wanted to use my Windows PC from my old iMac anywhere, without paid remote desktop tools or accounts.</p></div>
+      <div><h4>How it works</h4><p>The screen is captured with Electron's desktopCapturer and sent straight between the two computers over encrypted WebRTC. A signalling server only helps them find each other.</p></div>
+      <div><h4>Hardest part</h4><p>Mouse and keyboard control on older Macs (macOS 10.13–13), where the usual library doesn't work. I solved it with a small Python script that uses the Mac's built-in Quartz. Plus security: a new password every session and a lock after 5 wrong tries.</p></div>
+    </div>
+  </article>
 
+  <article class="feat" style="--c:#ff9500">
+    <div class="feat-top">
+      <div>
+        <span class="chip">v1.0.0 · Windows 10 and 11</span>
+        <h3>Islet</h3>
+        <p class="lead">A Dynamic Island for Windows: music with synced lyrics, Claude Code status, weather, timers, a command bar and more, in one pill at the top of the screen.</p>
+        <ul class="stack"><li>Go</li><li>Win32 API</li><li>Windows media controls</li><li>LRCLIB</li><li>No Electron, no .NET</li></ul>
+        <div class="links"><a href="https://github.com/SantaNarko/Islet-WinIsland">View on GitHub</a><a href="https://github.com/SantaNarko/Islet-WinIsland/releases/latest">Download</a></div>
+      </div>
+      <div class="shots">
+        <div class="shot pill"><img src="assets/islet-lyrics.png" width="508" height="84" alt="Islet collapsed, showing the current lyric line" loading="lazy"></div>
+        <div class="shot"><img src="assets/islet-music.png" width="892" height="552" alt="Islet Music tab with player, synced lyrics and translation" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="cols">
+      <div><h4>The problem</h4><p>Windows has nothing like the iPhone's Dynamic Island. I wanted the things I check all day in one small place that doesn't get in the way.</p></div>
+      <div><h4>How it works</h4><p>A single small .exe written in Go that talks to Windows directly. It reads what is playing from Windows media controls and gets synced lyrics from LRCLIB.</p></div>
+      <div><h4>Hardest part</h4><p>Keeping it fast and keeping lyrics in time with the song with almost no delay. When a player gives no time, you click the line you hear and Islet syncs to it. When YouTube gives no cover, it finds one online.</p></div>
+    </div>
+  </article>
+
+  <h3 class="other-h">Other projects</h3>
+  <div class="grid">
+    <article class="card" style="--c:#28a745"><span class="chip">Released</span><h3>Pigiau</h3><p>Find the cheapest Lithuanian supermarket for your shopping list: Lidl, Maxima, Rimi, Iki, Norfa and more.</p><ul class="stack"><li>HTML</li><li>JavaScript</li><li>Windows · Mac · Android</li></ul><div class="links"><a href="https://github.com/SantaNarko/pigiau">GitHub</a><a href="https://github.com/SantaNarko/pigiau/releases/latest">Download</a></div></article>
+    <article class="card" style="--c:#c1272d"><span class="chip">Released</span><h3>LithuaniaTV</h3><p>Lithuanian TV and radio in the browser: LRT, Delfi TV, M-1, Power Hit Radio and more. No sign-up, no ads.</p><ul class="stack"><li>JavaScript</li><li>HLS</li><li>hls.js</li></ul><div class="links"><a href="https://github.com/SantaNarko/LithuaniaTV">GitHub</a><a href="https://github.com/SantaNarko/LithuaniaTV/releases/latest">Download</a></div></article>
+    <article class="card" style="--c:#bf5af2"><div class="cover"><img src="assets/room-404.jpg" width="960" height="480" alt="Room 404 book cover" loading="lazy"></div><span class="chip">Complete, 4 volumes</span><h3>Room 404</h3><p>My anime-style light novel, academy action and horror in Japan, in Lithuanian and English, with its own reader app.</p><ul class="stack"><li>HTML reader app</li><li>LT / EN</li></ul><div class="links"><a href="https://github.com/SantaNarko/room-404">GitHub</a><a href="https://github.com/SantaNarko/room-404/releases/latest">Download</a></div></article>
+    <article class="card" style="--c:#30b0c7"><span class="chip">Released</span><h3>Wave</h3><p>A free, simple music player in the browser. Your songs stay on your device.</p><ul class="stack"><li>JavaScript</li><li>IndexedDB</li><li>Media Session API</li></ul><div class="links"><a href="https://github.com/SantaNarko/Wave">GitHub</a><a href="https://github.com/SantaNarko/Wave/releases/latest">Download</a></div></article>
+    <article class="card" style="--c:#e0115f"><span class="chip">Fan project</span><h3>Depeche Mode Radio</h3><p>Non-stop Depeche Mode, 24/7, with a browser for every studio album.</p><ul class="stack"><li>JavaScript</li><li>Audio streaming</li></ul><div class="links"><a href="https://github.com/SantaNarko/Depechemoderadio">GitHub</a><a href="https://github.com/SantaNarko/Depechemoderadio/releases/latest">Download</a></div></article>
+    <article class="card" style="--c:#5e5ce6"><span class="chip">On air 24/7</span><h3>10 FM</h3><p>My own internet radio station with AI and royalty-free music, plus LRT news and weather read out automatically.</p><div class="links"><span class="soon">Coming to GitHub soon</span></div></article>
+    <article class="card" style="--c:#ff6a00"><span class="chip">On hold</span><h3>Amber</h3><p>A Mac-style desktop for Windows, and AmberOS, a Linux system that boots from USB.</p><ul class="stack"><li>Linux</li></ul><div class="links"><span class="soon">Coming to GitHub soon</span></div></article>
+    <article class="card" style="--c:#ff9f0a"><span class="chip">In development</span><h3>Transport simulator</h3><p>A game in the spirit of Euro Truck Simulator, set in Europe, with trucks, buses, ships and planes.</p><ul class="stack"><li>Godot 4</li></ul><div class="links"><span class="soon">Coming to GitHub soon</span></div></article>
+    <article class="card" style="--c:#ff2d55"><span class="chip">YouTube</span><h3>Intelligent Stories</h3><p>My YouTube channel for short films and stories made with AI.</p><div class="links"><a href="https://www.youtube.com/results?search_query=Intelligent+Stories">Find on YouTube</a></div></article>
   </div>
 </section>
 
@@ -355,8 +237,9 @@ svg{display:block;width:100%;height:auto}
       <dl>
         <dt>Based in</dt><dd>Lithuania</dd>
         <dt>Builds for</dt><dd>Windows, macOS, Linux, iPhone, Android, web</dd>
-        <dt>Tools</dt><dd>Nova Studio, GitHub Actions, Godot 4</dd>
-        <dt>Languages</dt><dd>Lithuanian, English</dd>
+        <dt>Languages I use</dt><dd>JavaScript, Go, Python, HTML and CSS</dd>
+        <dt>Tools</dt><dd>Electron, Nova Studio, Git, GitHub Actions, Godot 4</dd>
+        <dt>Speaks</dt><dd>Lithuanian, English</dd>
         <dt>Code</dt><dd><a href="https://github.com/SantaNarko">github.com/SantaNarko</a></dd>
       </dl>
     </div>
