@@ -56,7 +56,7 @@ svg{display:block;width:100%;height:auto}
 </style>
 <header class="hero wrap">
   <h1>Vakaris Jonas Jankauskas</h1>
-  <p>Builder from Lithuania. I make apps, developer tools, desktop shells, a radio station and stories, and I publish all of it on GitHub.</p>
+  <p>Builder from Lithuania. I make apps, developer tools, desktop shells, a radio station and stories, Released projects are open source on GitHub.</p>
   <div class="cta">
     <a class="btn" href="#work">See my projects</a>
     <a class="btn ghost" href="https://github.com/SantaNarko">GitHub profile</a>
@@ -130,7 +130,9 @@ svg{display:block;width:100%;height:auto}
 .chip{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:980px;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c);margin-bottom:12px}
 .links{display:flex;gap:20px;flex-wrap:wrap;font-size:17px}
 .links a{white-space:nowrap}.links a::after{content:" ›"}.soon{color:var(--sub);font-size:15px}
-.other-h{font-size:clamp(26px,3.4vw,34px);letter-spacing:-.02em;margin:clamp(48px,7vw,80px) 0 18px;font-weight:700}
+.other-h{font-size:clamp(26px,3.4vw,34px);letter-spacing:-.02em;margin:clamp(48px,7vw,80px) 0 6px;font-weight:700}
+.other-p{color:var(--sub);margin:0 0 20px;font-size:17px}
+.wip .card{background:transparent;border:1.5px dashed var(--line)}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .card{background:var(--tile);border-radius:22px;padding:24px;display:flex;flex-direction:column}
 .card h3{font-size:22px;letter-spacing:-.015em;margin:0 0 6px}
@@ -203,17 +205,23 @@ svg{display:block;width:100%;height:auto}
     </div>
   </article>
 
-  <h3 class="other-h">Other projects</h3>
+  <h3 class="other-h">More released projects</h3>
+  <p class="other-p">Finished and ready to download or watch.</p>
   <div class="grid">
     <article class="card" style="--c:#28a745"><span class="chip">Released</span><h3>Pigiau</h3><p>Find the cheapest Lithuanian supermarket for your shopping list: Lidl, Maxima, Rimi, Iki, Norfa and more.</p><ul class="stack"><li>HTML</li><li>JavaScript</li><li>Windows · Mac · Android</li></ul><div class="links"><a href="https://github.com/SantaNarko/pigiau">GitHub</a><a href="https://github.com/SantaNarko/pigiau/releases/latest">Download</a></div></article>
     <article class="card" style="--c:#c1272d"><span class="chip">Released</span><h3>LithuaniaTV</h3><p>Lithuanian TV and radio in the browser: LRT, Delfi TV, M-1, Power Hit Radio and more. No sign-up, no ads.</p><ul class="stack"><li>JavaScript</li><li>HLS</li><li>hls.js</li></ul><div class="links"><a href="https://github.com/SantaNarko/LithuaniaTV">GitHub</a><a href="https://github.com/SantaNarko/LithuaniaTV/releases/latest">Download</a></div></article>
     <article class="card" style="--c:#bf5af2"><div class="cover"><img src="assets/room-404.jpg" width="960" height="480" alt="Room 404 book cover" loading="lazy"></div><span class="chip">Complete, 4 volumes</span><h3>Room 404</h3><p>My anime-style light novel, academy action and horror in Japan, in Lithuanian and English, with its own reader app.</p><ul class="stack"><li>HTML reader app</li><li>LT / EN</li></ul><div class="links"><a href="https://github.com/SantaNarko/room-404">GitHub</a><a href="https://github.com/SantaNarko/room-404/releases/latest">Download</a></div></article>
     <article class="card" style="--c:#30b0c7"><span class="chip">Released</span><h3>Wave</h3><p>A free, simple music player in the browser. Your songs stay on your device.</p><ul class="stack"><li>JavaScript</li><li>IndexedDB</li><li>Media Session API</li></ul><div class="links"><a href="https://github.com/SantaNarko/Wave">GitHub</a><a href="https://github.com/SantaNarko/Wave/releases/latest">Download</a></div></article>
     <article class="card" style="--c:#e0115f"><span class="chip">Fan project</span><h3>Depeche Mode Radio</h3><p>Non-stop Depeche Mode, 24/7, with a browser for every studio album.</p><ul class="stack"><li>JavaScript</li><li>Audio streaming</li></ul><div class="links"><a href="https://github.com/SantaNarko/Depechemoderadio">GitHub</a><a href="https://github.com/SantaNarko/Depechemoderadio/releases/latest">Download</a></div></article>
+    <article class="card" style="--c:#ff2d55"><span class="chip">YouTube</span><h3>Intelligent Stories</h3><p>My YouTube channel for short films and stories made with AI.</p><div class="links"><a href="https://www.youtube.com/results?search_query=Intelligent+Stories">Find on YouTube</a></div></article>
+  </div>
+
+  <h3 class="other-h">In progress</h3>
+  <p class="other-p">Projects I'm still building. They will go on GitHub when they are ready.</p>
+  <div class="grid wip">
     <article class="card" style="--c:#5e5ce6"><span class="chip">On air 24/7</span><h3>10 FM</h3><p>My own internet radio station with AI and royalty-free music, plus LRT news and weather read out automatically.</p><div class="links"><span class="soon">Coming to GitHub soon</span></div></article>
     <article class="card" style="--c:#ff6a00"><span class="chip">On hold</span><h3>Amber</h3><p>A Mac-style desktop for Windows, and AmberOS, a Linux system that boots from USB.</p><ul class="stack"><li>Linux</li></ul><div class="links"><span class="soon">Coming to GitHub soon</span></div></article>
     <article class="card" style="--c:#ff9f0a"><span class="chip">In development</span><h3>Transport simulator</h3><p>A game in the spirit of Euro Truck Simulator, set in Europe, with trucks, buses, ships and planes.</p><ul class="stack"><li>Godot 4</li></ul><div class="links"><span class="soon">Coming to GitHub soon</span></div></article>
-    <article class="card" style="--c:#ff2d55"><span class="chip">YouTube</span><h3>Intelligent Stories</h3><p>My YouTube channel for short films and stories made with AI.</p><div class="links"><a href="https://www.youtube.com/results?search_query=Intelligent+Stories">Find on YouTube</a></div></article>
   </div>
 </section>
 
@@ -231,7 +239,7 @@ svg{display:block;width:100%;height:auto}
     <div>
       <h2 class="sec-h">About me</h2>
       <p>I'm Vakaris, a builder from Lithuania. I like big projects: my own IDE, my own desktop, my own radio station. If I want something to exist, I try to make it.</p>
-      <p>All my code is public, and every project with a release has a simple download, so anyone can try it.</p>
+      <p>Released projects are open source, and each one has a simple download, so anyone can try it.</p>
     </div>
     <div class="facts">
       <dl>
