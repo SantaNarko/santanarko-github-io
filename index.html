@@ -110,6 +110,24 @@ svg{display:block;width:100%;height:auto}
 </header>
 
 <style>
+.why{padding:clamp(48px,7vw,88px) 0 0}
+.why-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.why-i{border-top:2px solid var(--ink);padding-top:14px}
+.why-i h3{font-size:19px;letter-spacing:-.01em;margin:0 0 6px;line-height:1.25}
+.why-i p{margin:0;color:var(--sub);font-size:15px}
+@media(max-width:900px){.why-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.why-g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="why wrap" aria-label="What I build">
+  <div class="why-g">
+    <div class="why-i"><h3>Real desktop apps, not only websites</h3><p>An IDE, a remote desktop tool and a Windows add-on that run as installed programs.</p></div>
+    <div class="why-i"><h3>Many platforms</h3><p>Windows, Mac, Linux, iPhone, Android and the web.</p></div>
+    <div class="why-i"><h3>Code and creativity</h3><p>Apps and tools, but also a novel, a radio station and AI films.</p></div>
+    <div class="why-i"><h3>Public code and real releases</h3><p>Open source on GitHub, with installers anyone can download.</p></div>
+  </div>
+</section>
+
+<style>
 #work{padding:clamp(56px,8vw,110px) 0 0}
 .sec-h{font-size:clamp(32px,4.6vw,48px);line-height:1.08;letter-spacing:-.025em;font-weight:700;margin:0 0 10px;text-wrap:balance}
 .sec-p{color:var(--sub);font-size:19px;margin:0 0 32px;max-width:38em}
