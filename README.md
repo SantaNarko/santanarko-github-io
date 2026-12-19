@@ -2,7 +2,7 @@
 
 My personal portfolio website. It shows all my projects in one place, with links to their code and downloads.
 
-**Open the website:** https://vakajank-cy.github.io/
+**Open the website:** https://vakajank-cy.github.io/vakajank-cy-github-io/
 
 GitHub: [@Vakajank-cy](https://github.com/Vakajank-cy)
 
