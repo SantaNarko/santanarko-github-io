@@ -1,0 +1,495 @@
+{
+ "updated": "2026-12-19T13:09:44.591Z",
+ "owner": "Vakajank-cy",
+ "apps": [
+  {
+   "id": "nova-studio",
+   "repo": "nova-studio",
+   "name": "Nova Studio",
+   "category": "dev",
+   "accent": "#7c5cff",
+   "featured": true,
+   "en": "Build apps for iPhone, Android, Windows, Linux, Mac and the web, by writing code or dragging blocks.",
+   "lt": "Kurk programas iPhone, Android, Windows, Linux, Mac ir internetui: kodu arba tempdamas blokus.",
+   "screenshot": "../assets/nova-studio.jpg",
+   "version": "1.2.6",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/nova-studio/releases/tag/v1.2.6",
+   "source": "https://github.com/Vakajank-cy/nova-studio",
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Nova.Studio.Setup.1.2.6.exe",
+     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.2.6/Nova.Studio.Setup.1.2.6.exe",
+     "size": 143041240
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Nova-Studio-1.2.6-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.2.6/Nova-Studio-1.2.6-mac-arm64.dmg",
+     "size": 133337636
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Nova-Studio-1.2.6-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.2.6/Nova-Studio-1.2.6-mac-x64.dmg",
+     "size": 141385880
+    },
+    {
+     "os": "mac",
+     "label": "Older Intel Mac",
+     "name": "Nova-Studio-1.2.6-mac-legacy-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.2.6/Nova-Studio-1.2.6-mac-legacy-x64.dmg",
+     "size": 130030150
+    },
+    {
+     "os": "linux",
+     "label": "AppImage",
+     "name": "Nova-Studio-1.2.6-x86_64.AppImage",
+     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.2.6/Nova-Studio-1.2.6-x86_64.AppImage",
+     "size": 117176824
+    },
+    {
+     "os": "linux",
+     "label": ".deb",
+     "name": "nova-studio_1.2.6_amd64.deb",
+     "url": "https://github.com/Vakajank-cy/nova-studio/releases/download/v1.2.6/nova-studio_1.2.6_amd64.deb",
+     "size": 96387628
+    }
+   ],
+   "count": 7
+  },
+  {
+   "id": "cadenza",
+   "repo": "cadenza",
+   "name": "Cadenza",
+   "category": "create",
+   "accent": "#ff375f",
+   "featured": true,
+   "en": "A music studio in the style of Logic Pro: tracks, instruments, effects and mixing.",
+   "lt": "Muzikos studija Logic Pro stiliumi: takeliai, instrumentai, efektai ir maišymas.",
+   "screenshot": "../assets/cadenza.jpg",
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/cadenza/releases",
+   "source": "https://github.com/Vakajank-cy/cadenza",
+   "downloads": []
+  },
+  {
+   "id": "prism",
+   "repo": "prism",
+   "name": "Prism",
+   "category": "create",
+   "accent": "#5e5ce6",
+   "en": "A photo editor with layers, brushes, selections, filters and text.",
+   "lt": "Nuotraukų redaktorius su sluoksniais, teptukais, žymėjimu, filtrais ir tekstu.",
+   "version": "1.1.4",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/prism/releases/tag/v1.1.4",
+   "source": "https://github.com/Vakajank-cy/prism",
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Prism-Setup-1.1.4-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.4/Prism-Setup-1.1.4-Windows.exe",
+     "size": 123475397
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "Prism-1.1.4-Windows-portable.exe",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.4/Prism-1.1.4-Windows-portable.exe",
+     "size": 74581685
+    },
+    {
+     "os": "mac",
+     "label": "App",
+     "name": "Prism-1.1.4-macOS.dmg",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.4/Prism-1.1.4-macOS.dmg",
+     "size": 180018745
+    },
+    {
+     "os": "linux",
+     "label": "AppImage",
+     "name": "Prism-1.1.4-Linux-x86_64.AppImage",
+     "url": "https://github.com/Vakajank-cy/prism/releases/download/v1.1.4/Prism-1.1.4-Linux-x86_64.AppImage",
+     "size": 108298288
+    }
+   ],
+   "count": 5
+  },
+  {
+   "id": "frameline",
+   "repo": "frameline",
+   "name": "Frameline",
+   "category": "create",
+   "accent": "#ff9f0a",
+   "en": "A video editor: timeline, cuts, titles, music and MP4 export. No watermark.",
+   "lt": "Video redaktorius: laiko juosta, karpymas, užrašai, muzika ir MP4 eksportas. Be vandenženklio.",
+   "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/frameline/main/docs/screenshot.png",
+   "version": "1.1.4",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/frameline/releases/tag/v1.1.4",
+   "source": "https://github.com/Vakajank-cy/frameline",
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Frameline-Setup-1.1.4-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.4/Frameline-Setup-1.1.4-Windows.exe",
+     "size": 153912757
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "Frameline-1.1.4-Windows-portable.exe",
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.4/Frameline-1.1.4-Windows-portable.exe",
+     "size": 94953854
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Frameline-1.1.4-macOS-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.4/Frameline-1.1.4-macOS-arm64.dmg",
+     "size": 117744852
+    },
+    {
+     "os": "linux",
+     "label": "AppImage",
+     "name": "Frameline-1.1.4-Linux-x86_64.AppImage",
+     "url": "https://github.com/Vakajank-cy/frameline/releases/download/v1.1.4/Frameline-1.1.4-Linux-x86_64.AppImage",
+     "size": 137988559
+    }
+   ],
+   "count": 5
+  },
+  {
+   "id": "bridge",
+   "repo": "bridge",
+   "name": "Bridge",
+   "category": "tools",
+   "accent": "#0a84ff",
+   "en": "Share your screen and control your computer over the internet, from another computer.",
+   "lt": "Matyk ir valdyk savo kompiuterį per internetą iš kito kompiuterio.",
+   "screenshot": "../assets/bridge-home.png",
+   "version": "1.2.3",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/bridge/releases/tag/v1.2.3",
+   "source": "https://github.com/Vakajank-cy/bridge",
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Bridge-Setup-1.2.3.exe",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.3/Bridge-Setup-1.2.3.exe",
+     "size": 129470607
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "Bridge-1.2.3-portable.exe",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.3/Bridge-1.2.3-portable.exe",
+     "size": 77708916
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Bridge-1.2.3-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.3/Bridge-1.2.3-mac-arm64.dmg",
+     "size": 103998055
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Bridge-1.2.3-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.3/Bridge-1.2.3-mac-x64.dmg",
+     "size": 108603164
+    },
+    {
+     "os": "mac",
+     "label": "Older Intel Mac",
+     "name": "Bridge-1.2.3-mac-legacy-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/bridge/releases/download/v1.2.3/Bridge-1.2.3-mac-legacy-x64.dmg",
+     "size": 98720621
+    }
+   ],
+   "count": 5
+  },
+  {
+   "id": "veil",
+   "repo": "veil",
+   "name": "Veil",
+   "category": "tools",
+   "accent": "#30d158",
+   "en": "A VPN through your own server, built on WireGuard. One button to connect.",
+   "lt": "VPN per tavo paties serverį, su WireGuard. Vienas mygtukas prisijungti.",
+   "skip": "server",
+   "version": "1.1.5",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/veil/releases/tag/v1.1.5",
+   "source": "https://github.com/Vakajank-cy/veil",
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Veil-Setup-1.1.5-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.5/Veil-Setup-1.1.5-Windows.exe",
+     "size": 126411218
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "Veil-1.1.5-Windows-portable.exe",
+     "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.5/Veil-1.1.5-Windows-portable.exe",
+     "size": 76672214
+    },
+    {
+     "os": "mac",
+     "label": "App",
+     "name": "Veil-1.1.5-macOS.dmg",
+     "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.5/Veil-1.1.5-macOS.dmg",
+     "size": 185128621
+    },
+    {
+     "os": "linux",
+     "label": "AppImage",
+     "name": "Veil-1.1.5-Linux-x86_64.AppImage",
+     "url": "https://github.com/Vakajank-cy/veil/releases/download/v1.1.5/Veil-1.1.5-Linux-x86_64.AppImage",
+     "size": 111000015
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "islet",
+   "repo": "Islet-WinIsland",
+   "name": "Islet",
+   "category": "desktop",
+   "accent": "#bf5af2",
+   "en": "A Dynamic Island for Windows: music with lyrics, weather, timers and more at the top of the screen.",
+   "lt": "Dynamic Island Windows'ui: muzika su dainų žodžiais, orai, laikmačiai ir daugiau ekrano viršuje.",
+   "screenshot": "../assets/islet-music.png",
+   "version": "1.3.2",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/Islet-WinIsland/releases/tag/v1.3.2",
+   "source": "https://github.com/Vakajank-cy/Islet-WinIsland",
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Islet.exe",
+     "url": "https://github.com/Vakajank-cy/Islet-WinIsland/releases/download/v1.3.2/Islet.exe",
+     "size": 9940992
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "amber",
+   "repo": "amber",
+   "name": "Amber",
+   "category": "desktop",
+   "accent": "#ff9f0a",
+   "en": "A Mac-style desktop for Windows: menu bar, Dock, Launchpad, Spotlight and Finder.",
+   "lt": "Mac stiliaus darbalaukis Windows'ui: meniu juosta, Dock, Launchpad, Spotlight ir Finder.",
+   "version": "1.2.1",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/amber/releases/tag/v1.2.1",
+   "source": "https://github.com/Vakajank-cy/amber",
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "ZIP",
+     "name": "Amber-Windows.zip",
+     "url": "https://github.com/Vakajank-cy/amber/releases/download/v1.2.1/Amber-Windows.zip",
+     "size": 3460806
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "keeper",
+   "repo": "keeper",
+   "name": "Keeper",
+   "category": "tools",
+   "accent": "#64d2ff",
+   "en": "Back up your folders to another drive in one click, and every day by itself.",
+   "lt": "Atsarginės aplankų kopijos į kitą diską vienu paspaudimu ir kasdien automatiškai.",
+   "version": "1.0.1",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/keeper/releases/tag/v1.0.1",
+   "source": "https://github.com/Vakajank-cy/keeper",
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Keeper.exe",
+     "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.0.1/Keeper.exe",
+     "size": 7594496
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "control-center",
+   "repo": "control-center",
+   "name": "Control Center",
+   "category": "tools",
+   "accent": "#30d158",
+   "en": "See and control your home PC from your phone: the radio, the computer, the apps.",
+   "lt": "Matyk ir valdyk namų kompiuterį iš telefono: radiją, kompiuterį, programas.",
+   "version": "1.0.1",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/control-center/releases/tag/v1.0.1",
+   "source": "https://github.com/Vakajank-cy/control-center",
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "ControlCenter.exe",
+     "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.0.1/ControlCenter.exe",
+     "size": 7365120
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "pigiau",
+   "repo": "pigiau",
+   "name": "Pigiau",
+   "category": "life",
+   "accent": "#34c759",
+   "en": "Find out which Lithuanian grocery store is cheapest for your shopping list.",
+   "lt": "Sužinok, kurioje Lietuvos parduotuvėje tavo pirkinių krepšelis pigiausias.",
+   "screenshot": "../assets/pigiau.jpg",
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/pigiau/releases",
+   "source": "https://github.com/Vakajank-cy/pigiau",
+   "downloads": []
+  },
+  {
+   "id": "recall",
+   "repo": "recall",
+   "name": "Recall",
+   "category": "life",
+   "accent": "#7c5cff",
+   "en": "A study helper: turns your notes into flashcards and tells you what to review each day.",
+   "lt": "Mokymosi pagalbininkas: iš konspekto padaro korteles ir primena, ką kartoti kasdien.",
+   "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/recall/main/assets/screenshot.jpg",
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/recall/releases",
+   "source": "https://github.com/Vakajank-cy/recall",
+   "downloads": []
+  },
+  {
+   "id": "room-404",
+   "repo": "room-404",
+   "name": "404 kambarys",
+   "category": "life",
+   "accent": "#ff453a",
+   "en": "Read the anime-style light novel \"Room 404\": academy action and horror, in English and Lithuanian.",
+   "lt": "Skaityk anime stiliaus knygą „404 kambarys“: akademijos veiksmas ir siaubas, lietuviškai ir angliškai.",
+   "screenshot": "../assets/room-404.jpg",
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/room-404/releases",
+   "source": "https://github.com/Vakajank-cy/room-404",
+   "downloads": []
+  },
+  {
+   "id": "europos-keliai",
+   "repo": "europos-keliai",
+   "name": "Europos Keliai",
+   "category": "games",
+   "accent": "#0a84ff",
+   "featured": true,
+   "en": "A transport simulator on a real map of Europe: trucks, buses, planes and ferries.",
+   "lt": "Transporto simuliatorius tikrame Europos žemėlapyje: sunkvežimiai, autobusai, lėktuvai ir keltai.",
+   "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/europos-keliai/main/docs/driving.png",
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/europos-keliai/releases",
+   "source": "https://github.com/Vakajank-cy/europos-keliai",
+   "downloads": []
+  },
+  {
+   "id": "drasiai",
+   "repo": "drasiai",
+   "name": "Drąsiai",
+   "category": "games",
+   "accent": "#ff4f8b",
+   "en": "Truth or Dare and Spin the Bottle online with friends: join with a 4-letter code.",
+   "lt": "Tiesa ar drąsa ir butelio sukimas internetu su draugais: prisijunk su 4 raidžių kodu.",
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/drasiai/releases",
+   "source": "https://github.com/Vakajank-cy/drasiai",
+   "downloads": []
+  },
+  {
+   "id": "10fm",
+   "repo": "10fm",
+   "name": "10 FM",
+   "category": "media",
+   "accent": "#5e5ce6",
+   "en": "Listen to 10 FM, an internet radio station from Lithuania: music 24/7, news and weather.",
+   "lt": "Klausyk 10 FM, internetinio radijo iš Lietuvos: muzika visą parą, žinios ir orai.",
+   "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/10fm/main/screenshot.png",
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/10fm/releases",
+   "source": "https://github.com/Vakajank-cy/10fm",
+   "downloads": []
+  },
+  {
+   "id": "lithuaniatv",
+   "repo": "LithuaniaTV",
+   "name": "LithuaniaTV",
+   "category": "media",
+   "accent": "#c1272d",
+   "en": "Lithuanian TV channels and radio in your browser. No sign-up, no ads.",
+   "lt": "Lietuvos TV kanalai ir radijas naršyklėje. Be registracijos ir reklamų.",
+   "screenshot": "../assets/lithuaniatv.jpg",
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/LithuaniaTV/releases",
+   "source": "https://github.com/Vakajank-cy/LithuaniaTV",
+   "downloads": []
+  },
+  {
+   "id": "wave",
+   "repo": "Wave",
+   "name": "Wave",
+   "category": "media",
+   "accent": "#5e5ce6",
+   "en": "A simple music player in your browser. Your songs stay on your device.",
+   "lt": "Paprastas muzikos grotuvas naršyklėje. Tavo dainos lieka tavo įrenginyje.",
+   "screenshot": "../assets/wave.jpg",
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/Wave/releases",
+   "source": "https://github.com/Vakajank-cy/Wave",
+   "downloads": []
+  },
+  {
+   "id": "depeche-mode-radio",
+   "repo": "Depechemoderadio",
+   "name": "Depeche Mode Radio",
+   "category": "media",
+   "accent": "#636366",
+   "en": "Non-stop Depeche Mode radio in your browser, with every studio album.",
+   "lt": "Depeche Mode radijas be sustojimo naršyklėje, su visais studijiniais albumais.",
+   "version": "",
+   "date": "",
+   "release": "https://github.com/Vakajank-cy/Depechemoderadio/releases",
+   "source": "https://github.com/Vakajank-cy/Depechemoderadio",
+   "downloads": []
+  }
+ ]
+}

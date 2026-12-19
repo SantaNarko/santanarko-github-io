@@ -1,0 +1,74 @@
+// Builds store/apps.json from store/apps.config.json and the newest GitHub release of every app.
+// Runs in GitHub Actions (with GITHUB_TOKEN) a few times a day, and can run by hand:  node scripts/build-store.mjs
+import { readFile, writeFile } from 'node:fs/promises';
+
+const OWNER = process.env.STORE_OWNER || 'Vakajank-cy';
+const root = new URL('../store/', import.meta.url);
+const apps = JSON.parse(await readFile(new URL('apps.config.json', root), 'utf8'));
+const headers = { 'User-Agent': 'vakajank-store', Accept: 'application/vnd.github+json' };
+if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+
+/** Newest release from the API; falls back to the public release page when the API is not reachable. */
+async function latest(repo) {
+  const r = await fetch(`https://api.github.com/repos/${OWNER}/${repo}/releases/latest`, { headers });
+  if (r.ok) {
+    const j = await r.json();
+    return {
+      tag: j.tag_name, date: (j.published_at || '').slice(0, 10), page: j.html_url,
+      assets: (j.assets || []).map((a) => ({ name: a.name, size: a.size, url: a.browser_download_url, downloads: a.download_count })),
+    };
+  }
+  // fallback: follow /releases/latest and read the asset list
+  const page = await fetch(`https://github.com/${OWNER}/${repo}/releases/latest`, { headers: { 'User-Agent': headers['User-Agent'] }, redirect: 'follow' });
+  if (!page.ok) throw new Error(`${repo}: HTTP ${r.status} / ${page.status}`);
+  const tag = decodeURIComponent(page.url.split('/tag/')[1] || '');
+  if (!tag) throw new Error(`${repo}: no release`);
+  const html = await (await fetch(`https://github.com/${OWNER}/${repo}/releases/expanded_assets/${tag}`, { headers: { 'User-Agent': headers['User-Agent'] } })).text();
+  const seen = new Set(); const assets = [];
+  for (const m of html.matchAll(/href="(\/[^"]+\/releases\/download\/[^"]+)"/g)) {
+    if (seen.has(m[1])) continue; seen.add(m[1]);
+    assets.push({ name: decodeURIComponent(m[1].split('/').pop()), size: 0, url: 'https://github.com' + m[1] });
+  }
+  const d = html.match(/datetime="(\d{4}-\d\d-\d\d)/);
+  return { tag, date: d ? d[1] : '', page: page.url, assets };
+}
+
+/** Which files are for which system, best first. */
+function classify(assets, skip) {
+  const out = [];
+  const add = (os, label, a) => out.push({ os, label, name: a.name, url: a.url, size: a.size || 0 });
+  const usable = assets.filter((a) => !(skip && new RegExp(skip, 'i').test(a.name)) && !/\.(blockmap|yml|sha256|sig|txt)$/i.test(a.name));
+  const pick = (rx, not) => usable.filter((a) => rx.test(a.name) && !(not && not.test(a.name)));
+  // Windows: installer first, then a single .exe, then the portable one, then a zip
+  const win = [...pick(/setup.*\.exe$/i), ...pick(/\.exe$/i, /setup|portable/i), ...pick(/portable.*\.exe$/i), ...pick(/(win|windows).*\.zip$/i)];
+  win.forEach((a) => add('windows', /portable/i.test(a.name) ? 'Portable' : /\.zip$/i.test(a.name) ? 'ZIP' : /setup/i.test(a.name) ? 'Installer' : 'App', a));
+  // Mac: Apple silicon, Intel, older Intel Macs
+  const mac = pick(/\.dmg$|mac.*\.zip$/i);
+  mac.sort((x, y) => rank(x.name) - rank(y.name));
+  function rank(n) { return /arm64/i.test(n) ? 0 : /legacy/i.test(n) ? 2 : /x64|intel/i.test(n) ? 1 : 0; }
+  mac.forEach((a) => add('mac', /arm64/i.test(a.name) ? 'Apple silicon' : /legacy/i.test(a.name) ? 'Older Intel Mac' : /x64|intel/i.test(a.name) ? 'Intel' : 'App', a));
+  pick(/\.AppImage$/i).forEach((a) => add('linux', 'AppImage', a));
+  pick(/\.deb$/i).forEach((a) => add('linux', '.deb', a));
+  pick(/linux.*\.(zip|tar\.gz)$/i).forEach((a) => add('linux', 'Archive', a));
+  pick(/\.apk$/i).forEach((a) => add('android', 'APK', a));
+  pick(/\.ipa$/i).forEach((a) => add('ios', 'IPA', a));
+  pick(/\.html$/i).forEach((a) => add('web', 'Open in browser', a));
+  return out;
+}
+
+const result = [];
+for (const app of apps) {
+  try {
+    const rel = await latest(app.repo);
+    result.push({ ...app, version: rel.tag.replace(/^v/, ''), date: rel.date, release: rel.page,
+      source: `https://github.com/${OWNER}/${app.repo}`, downloads: classify(rel.assets, app.skip),
+      count: rel.assets.reduce((s, a) => s + (a.downloads || 0), 0) });
+    console.log('ok  ', app.id, rel.tag, rel.assets.length, 'files');
+  } catch (e) {
+    console.warn('skip', app.id, e.message);
+    result.push({ ...app, version: '', date: '', release: `https://github.com/${OWNER}/${app.repo}/releases`,
+      source: `https://github.com/${OWNER}/${app.repo}`, downloads: [] });
+  }
+}
+await writeFile(new URL('apps.json', root), JSON.stringify({ updated: new Date().toISOString(), owner: OWNER, apps: result }, null, 1) + '\n');
+console.log('wrote store/apps.json with', result.length, 'apps');

@@ -6,6 +6,12 @@ My personal portfolio website. It shows all my projects in one place, with links
 
 GitHub: [@Vakajank-cy](https://github.com/Vakajank-cy)
 
+## App Store
+
+**https://vakajank-cy.github.io/vakajank-cy-github-io/store/**: all my apps in one place, with a download button that picks the right file for your computer (Windows, Mac, Linux, Android or the browser).
+
+The list is built from the newest GitHub release of every app by the [Update App Store](.github/workflows/store.yml) workflow, every 4 hours. To add an app, add it to [`store/apps.config.json`](store/apps.config.json) and put a 256×256 icon in `store/icons/<id>.png`.
+
 ## Featured projects
 
 | Project | What it is |
