@@ -4,7 +4,7 @@ My personal portfolio website. It shows all my projects in one place, with links
 
 **Open the website:** https://vakajank-cy.github.io/santanarko-github-io/
 
-GitHub: [@Vakajank-cy](https://github.com/Vakajank-cy) (used to be SantaNarko)
+GitHub: [@Vakajank-cy](https://github.com/Vakajank-cy)
 
 ## Featured projects
 
