@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:09:44.591Z",
+ "updated": "2026-12-19T13:12:07.759Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -72,11 +72,41 @@
    "en": "A music studio in the style of Logic Pro: tracks, instruments, effects and mixing.",
    "lt": "Muzikos studija Logic Pro stiliumi: takeliai, instrumentai, efektai ir maišymas.",
    "screenshot": "../assets/cadenza.jpg",
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/cadenza/releases",
+   "version": "1.3.0",
+   "date": "2026-12-19",
+   "release": "https://github.com/Vakajank-cy/cadenza/releases/tag/v1.3.0",
    "source": "https://github.com/Vakajank-cy/cadenza",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Cadenza-Setup-1.3.0-Windows.exe",
+     "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.3.0/Cadenza-Setup-1.3.0-Windows.exe",
+     "size": 18819664
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "Cadenza-1.3.0-Windows-portable.zip",
+     "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.3.0/Cadenza-1.3.0-Windows-portable.zip",
+     "size": 14047574
+    },
+    {
+     "os": "mac",
+     "label": "App",
+     "name": "Cadenza-1.3.0-macOS.dmg",
+     "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.3.0/Cadenza-1.3.0-macOS.dmg",
+     "size": 32739323
+    },
+    {
+     "os": "linux",
+     "label": "AppImage",
+     "name": "Cadenza-1.3.0-Linux-x86_64.AppImage",
+     "url": "https://github.com/Vakajank-cy/cadenza/releases/download/v1.3.0/Cadenza-1.3.0-Linux-x86_64.AppImage",
+     "size": 16886264
+    }
+   ],
+   "count": 4
   },
   {
    "id": "prism",
@@ -280,7 +310,7 @@
    "downloads": [
     {
      "os": "windows",
-     "label": "Installer",
+     "label": "App",
      "name": "Islet.exe",
      "url": "https://github.com/Vakajank-cy/Islet-WinIsland/releases/download/v1.3.2/Islet.exe",
      "size": 9940992
@@ -326,7 +356,7 @@
    "downloads": [
     {
      "os": "windows",
-     "label": "Installer",
+     "label": "App",
      "name": "Keeper.exe",
      "url": "https://github.com/Vakajank-cy/keeper/releases/download/v1.0.1/Keeper.exe",
      "size": 7594496
@@ -349,7 +379,7 @@
    "downloads": [
     {
      "os": "windows",
-     "label": "Installer",
+     "label": "App",
      "name": "ControlCenter.exe",
      "url": "https://github.com/Vakajank-cy/control-center/releases/download/v1.0.1/ControlCenter.exe",
      "size": 7365120
@@ -366,11 +396,62 @@
    "en": "Find out which Lithuanian grocery store is cheapest for your shopping list.",
    "lt": "Sužinok, kurioje Lietuvos parduotuvėje tavo pirkinių krepšelis pigiausias.",
    "screenshot": "../assets/pigiau.jpg",
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/pigiau/releases",
+   "version": "1.2.1",
+   "date": "2026-12-14",
+   "release": "https://github.com/Vakajank-cy/pigiau/releases/tag/v1.2.1",
    "source": "https://github.com/Vakajank-cy/pigiau",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Pigiau-Setup-1.2.1.exe",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau-Setup-1.2.1.exe",
+     "size": 123895554
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "Pigiau-1.2.1-portable.exe",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau-1.2.1-portable.exe",
+     "size": 74389937
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Pigiau-1.2.1-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau-1.2.1-mac-arm64.dmg",
+     "size": 98325063
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Pigiau-1.2.1-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau-1.2.1-mac-x64.dmg",
+     "size": 102926840
+    },
+    {
+     "os": "android",
+     "label": "APK",
+     "name": "Pigiau.apk",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau.apk",
+     "size": 4547331
+    },
+    {
+     "os": "ios",
+     "label": "IPA",
+     "name": "Pigiau.ipa",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau.ipa",
+     "size": 628005
+    },
+    {
+     "os": "web",
+     "label": "Open in browser",
+     "name": "Pigiau.html",
+     "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau.html",
+     "size": 79868
+    }
+   ],
+   "count": 10
   },
   {
    "id": "recall",
@@ -381,11 +462,62 @@
    "en": "A study helper: turns your notes into flashcards and tells you what to review each day.",
    "lt": "Mokymosi pagalbininkas: iš konspekto padaro korteles ir primena, ką kartoti kasdien.",
    "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/recall/main/assets/screenshot.jpg",
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/recall/releases",
+   "version": "1.0.2",
+   "date": "2026-12-14",
+   "release": "https://github.com/Vakajank-cy/recall/releases/tag/v1.0.2",
    "source": "https://github.com/Vakajank-cy/recall",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Recall-Setup-1.0.2.exe",
+     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall-Setup-1.0.2.exe",
+     "size": 123888621
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "Recall-1.0.2-portable.exe",
+     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall-1.0.2-portable.exe",
+     "size": 74382138
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Recall-1.0.2-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall-1.0.2-mac-arm64.dmg",
+     "size": 98351619
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Recall-1.0.2-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall-1.0.2-mac-x64.dmg",
+     "size": 102962696
+    },
+    {
+     "os": "android",
+     "label": "APK",
+     "name": "Recall.apk",
+     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall.apk",
+     "size": 4397345
+    },
+    {
+     "os": "ios",
+     "label": "IPA",
+     "name": "Recall.ipa",
+     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall.ipa",
+     "size": 602284
+    },
+    {
+     "os": "web",
+     "label": "Open in browser",
+     "name": "Recall.html",
+     "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall.html",
+     "size": 69099
+    }
+   ],
+   "count": 11
   },
   {
    "id": "room-404",
@@ -396,11 +528,62 @@
    "en": "Read the anime-style light novel \"Room 404\": academy action and horror, in English and Lithuanian.",
    "lt": "Skaityk anime stiliaus knygą „404 kambarys“: akademijos veiksmas ir siaubas, lietuviškai ir angliškai.",
    "screenshot": "../assets/room-404.jpg",
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/room-404/releases",
+   "version": "1.0.2",
+   "date": "2026-12-14",
+   "release": "https://github.com/Vakajank-cy/room-404/releases/tag/v1.0.2",
    "source": "https://github.com/Vakajank-cy/room-404",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "404-kambarys-Setup-1.0.2.exe",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys-Setup-1.0.2.exe",
+     "size": 124115007
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "404-kambarys-1.0.2-portable.exe",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys-1.0.2-portable.exe",
+     "size": 74462128
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "404-kambarys-1.0.2-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys-1.0.2-mac-arm64.dmg",
+     "size": 98605109
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "404-kambarys-1.0.2-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys-1.0.2-mac-x64.dmg",
+     "size": 103205776
+    },
+    {
+     "os": "android",
+     "label": "APK",
+     "name": "404-kambarys-app.apk",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys-app.apk",
+     "size": 4752501
+    },
+    {
+     "os": "ios",
+     "label": "IPA",
+     "name": "404-kambarys-app.ipa",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys-app.ipa",
+     "size": 910346
+    },
+    {
+     "os": "web",
+     "label": "Open in browser",
+     "name": "404-kambarys.html",
+     "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys.html",
+     "size": 680530
+    }
+   ],
+   "count": 10
   },
   {
    "id": "europos-keliai",
@@ -412,11 +595,34 @@
    "en": "A transport simulator on a real map of Europe: trucks, buses, planes and ferries.",
    "lt": "Transporto simuliatorius tikrame Europos žemėlapyje: sunkvežimiai, autobusai, lėktuvai ir keltai.",
    "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/europos-keliai/main/docs/driving.png",
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/europos-keliai/releases",
+   "version": "9.1.0",
+   "date": "2026-12-12",
+   "release": "https://github.com/Vakajank-cy/europos-keliai/releases/tag/v9.1.0",
    "source": "https://github.com/Vakajank-cy/europos-keliai",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "ZIP",
+     "name": "EuroposKeliai-Windows.zip",
+     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.1.0/EuroposKeliai-Windows.zip",
+     "size": 34057274
+    },
+    {
+     "os": "mac",
+     "label": "App",
+     "name": "EuroposKeliai-Mac.zip",
+     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.1.0/EuroposKeliai-Mac.zip",
+     "size": 58994913
+    },
+    {
+     "os": "linux",
+     "label": "Archive",
+     "name": "EuroposKeliai-Linux.zip",
+     "url": "https://github.com/Vakajank-cy/europos-keliai/releases/download/v9.1.0/EuroposKeliai-Linux.zip",
+     "size": 26652515
+    }
+   ],
+   "count": 4
   },
   {
    "id": "drasiai",
@@ -426,11 +632,69 @@
    "accent": "#ff4f8b",
    "en": "Truth or Dare and Spin the Bottle online with friends: join with a 4-letter code.",
    "lt": "Tiesa ar drąsa ir butelio sukimas internetu su draugais: prisijunk su 4 raidžių kodu.",
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/drasiai/releases",
+   "version": "1.0.1",
+   "date": "2026-12-14",
+   "release": "https://github.com/Vakajank-cy/drasiai/releases/tag/v1.0.1",
    "source": "https://github.com/Vakajank-cy/drasiai",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "Installer",
+     "name": "Drasiai-Setup-1.0.1.exe",
+     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai-Setup-1.0.1.exe",
+     "size": 123912548
+    },
+    {
+     "os": "windows",
+     "label": "App",
+     "name": "DrasiaiServer-windows.exe",
+     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/DrasiaiServer-windows.exe",
+     "size": 6377984
+    },
+    {
+     "os": "windows",
+     "label": "Portable",
+     "name": "Drasiai-1.0.1-portable.exe",
+     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai-1.0.1-portable.exe",
+     "size": 74283549
+    },
+    {
+     "os": "mac",
+     "label": "Apple silicon",
+     "name": "Drasiai-1.0.1-mac-arm64.dmg",
+     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai-1.0.1-mac-arm64.dmg",
+     "size": 98398523
+    },
+    {
+     "os": "mac",
+     "label": "Intel",
+     "name": "Drasiai-1.0.1-mac-x64.dmg",
+     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai-1.0.1-mac-x64.dmg",
+     "size": 103004398
+    },
+    {
+     "os": "android",
+     "label": "APK",
+     "name": "Drasiai.apk",
+     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai.apk",
+     "size": 4461176
+    },
+    {
+     "os": "ios",
+     "label": "IPA",
+     "name": "Drasiai.ipa",
+     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai.ipa",
+     "size": 614554
+    },
+    {
+     "os": "web",
+     "label": "Open in browser",
+     "name": "Drasiai.html",
+     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai.html",
+     "size": 47527
+    }
+   ],
+   "count": 13
   },
   {
    "id": "10fm",
@@ -441,11 +705,20 @@
    "en": "Listen to 10 FM, an internet radio station from Lithuania: music 24/7, news and weather.",
    "lt": "Klausyk 10 FM, internetinio radijo iš Lietuvos: muzika visą parą, žinios ir orai.",
    "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/10fm/main/screenshot.png",
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/10fm/releases",
+   "version": "1.0.1",
+   "date": "2026-12-13",
+   "release": "https://github.com/Vakajank-cy/10fm/releases/tag/v1.0.1",
    "source": "https://github.com/Vakajank-cy/10fm",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "windows",
+     "label": "App",
+     "name": "10FM.exe",
+     "url": "https://github.com/Vakajank-cy/10fm/releases/download/v1.0.1/10FM.exe",
+     "size": 6871040
+    }
+   ],
+   "count": 3
   },
   {
    "id": "lithuaniatv",
@@ -456,11 +729,20 @@
    "en": "Lithuanian TV channels and radio in your browser. No sign-up, no ads.",
    "lt": "Lietuvos TV kanalai ir radijas naršyklėje. Be registracijos ir reklamų.",
    "screenshot": "../assets/lithuaniatv.jpg",
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/LithuaniaTV/releases",
+   "version": "1.1.1",
+   "date": "2026-12-12",
+   "release": "https://github.com/Vakajank-cy/LithuaniaTV/releases/tag/v1.1.1",
    "source": "https://github.com/Vakajank-cy/LithuaniaTV",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "web",
+     "label": "Open in browser",
+     "name": "LithuaniaTV.html",
+     "url": "https://github.com/Vakajank-cy/LithuaniaTV/releases/download/v1.1.1/LithuaniaTV.html",
+     "size": 23135
+    }
+   ],
+   "count": 2
   },
   {
    "id": "wave",
@@ -471,11 +753,20 @@
    "en": "A simple music player in your browser. Your songs stay on your device.",
    "lt": "Paprastas muzikos grotuvas naršyklėje. Tavo dainos lieka tavo įrenginyje.",
    "screenshot": "../assets/wave.jpg",
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/Wave/releases",
+   "version": "1.1.0",
+   "date": "2026-12-12",
+   "release": "https://github.com/Vakajank-cy/Wave/releases/tag/v1.1.0",
    "source": "https://github.com/Vakajank-cy/Wave",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "web",
+     "label": "Open in browser",
+     "name": "Wave.html",
+     "url": "https://github.com/Vakajank-cy/Wave/releases/download/v1.1.0/Wave.html",
+     "size": 13642
+    }
+   ],
+   "count": 2
   },
   {
    "id": "depeche-mode-radio",
@@ -485,11 +776,20 @@
    "accent": "#636366",
    "en": "Non-stop Depeche Mode radio in your browser, with every studio album.",
    "lt": "Depeche Mode radijas be sustojimo naršyklėje, su visais studijiniais albumais.",
-   "version": "",
-   "date": "",
-   "release": "https://github.com/Vakajank-cy/Depechemoderadio/releases",
+   "version": "1.1.0",
+   "date": "2026-12-12",
+   "release": "https://github.com/Vakajank-cy/Depechemoderadio/releases/tag/v1.1.0",
    "source": "https://github.com/Vakajank-cy/Depechemoderadio",
-   "downloads": []
+   "downloads": [
+    {
+     "os": "web",
+     "label": "Open in browser",
+     "name": "Depeche-Mode-Radio.html",
+     "url": "https://github.com/Vakajank-cy/Depechemoderadio/releases/download/v1.1.0/Depeche-Mode-Radio.html",
+     "size": 213425
+    }
+   ],
+   "count": 2
   }
  ]
 }
