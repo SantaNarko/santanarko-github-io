@@ -16,6 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -30,8 +33,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add store/apps.json
           git commit -m "App Store: newest versions"
-          git push
+          git push origin HEAD:main
           fi
+          # the site is served from the gh-pages branch
+          git push origin HEAD:gh-pages
       - name: Publish the site again
         # a push made by this workflow does not start a GitHub Pages build by itself
         if: always()
