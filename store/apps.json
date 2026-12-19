@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:12:07.759Z",
+ "updated": "2026-12-19T13:12:54.751Z",
  "owner": "Vakajank-cy",
  "apps": [
   {
@@ -438,7 +438,7 @@
     },
     {
      "os": "ios",
-     "label": "IPA",
+     "label": "IPA (sideload)",
      "name": "Pigiau.ipa",
      "url": "https://github.com/Vakajank-cy/pigiau/releases/download/v1.2.1/Pigiau.ipa",
      "size": 628005
@@ -504,7 +504,7 @@
     },
     {
      "os": "ios",
-     "label": "IPA",
+     "label": "IPA (sideload)",
      "name": "Recall.ipa",
      "url": "https://github.com/Vakajank-cy/recall/releases/download/v1.0.2/Recall.ipa",
      "size": 602284
@@ -570,7 +570,7 @@
     },
     {
      "os": "ios",
-     "label": "IPA",
+     "label": "IPA (sideload)",
      "name": "404-kambarys-app.ipa",
      "url": "https://github.com/Vakajank-cy/room-404/releases/download/v1.0.2/404-kambarys-app.ipa",
      "size": 910346
@@ -630,6 +630,7 @@
    "name": "Drąsiai",
    "category": "games",
    "accent": "#ff4f8b",
+   "skip": "server",
    "en": "Truth or Dare and Spin the Bottle online with friends: join with a 4-letter code.",
    "lt": "Tiesa ar drąsa ir butelio sukimas internetu su draugais: prisijunk su 4 raidžių kodu.",
    "version": "1.0.1",
@@ -643,13 +644,6 @@
      "name": "Drasiai-Setup-1.0.1.exe",
      "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai-Setup-1.0.1.exe",
      "size": 123912548
-    },
-    {
-     "os": "windows",
-     "label": "App",
-     "name": "DrasiaiServer-windows.exe",
-     "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/DrasiaiServer-windows.exe",
-     "size": 6377984
     },
     {
      "os": "windows",
@@ -681,7 +675,7 @@
     },
     {
      "os": "ios",
-     "label": "IPA",
+     "label": "IPA (sideload)",
      "name": "Drasiai.ipa",
      "url": "https://github.com/Vakajank-cy/drasiai/releases/download/v1.0.1/Drasiai.ipa",
      "size": 614554
