@@ -2,23 +2,28 @@
 
 My personal portfolio website. It shows all my projects in one place, with links to their code and downloads.
 
-**Open the website:** https://santanarko.github.io/santanarko-github-io/
+**Open the website:** https://vakajank-cy.github.io/santanarko-github-io/
 
-## Projects on the site
+GitHub: [@Vakajank-cy](https://github.com/Vakajank-cy) (used to be SantaNarko)
+
+## Featured projects
 
 | Project | What it is |
 |---|---|
-| [Nova Studio](https://github.com/SantaNarko/nova-studio) | An Xcode-like IDE for Windows, Linux and Mac |
-| [Islet](https://github.com/SantaNarko/Islet-WinIsland) | A Dynamic Island for Windows |
-| [Pigiau](https://github.com/SantaNarko/pigiau) | Grocery price comparison for Lithuanian stores |
-| [LithuaniaTV](https://github.com/SantaNarko/LithuaniaTV) | Lithuanian TV and radio in the browser |
-| [Bridge](https://github.com/SantaNarko/bridge) | Remote screen sharing and control |
-| [Wave](https://github.com/SantaNarko/Wave) | A simple music player in the browser |
-| [Depeche Mode Radio](https://github.com/SantaNarko/Depechemoderadio) | Non-stop Depeche Mode, 24/7 |
-| [Room 404](https://github.com/SantaNarko/room-404) | Anime-style light novel and its reader app |
-| Amber | Mac-style desktop for Windows and AmberOS (coming soon) |
-| 10 FM | My own 24/7 internet radio station (coming soon) |
-| Transport simulator | Europe transport game in Godot 4 (in development) |
+| [Cadenza](https://github.com/Vakajank-cy/cadenza) | A free music studio like Logic Pro, for Windows, Mac and Linux |
+| [Nova Studio](https://github.com/Vakajank-cy/nova-studio) | An Xcode-like IDE for Windows, Linux and Mac, with an AI code tutor |
+| [Bridge](https://github.com/Vakajank-cy/bridge) | Remote screen sharing and control |
+| [Islet](https://github.com/Vakajank-cy/Islet-WinIsland) | A Dynamic Island for Windows |
+
+## More released projects
+
+| Group | Projects |
+|---|---|
+| Creative tools | [Prism](https://github.com/Vakajank-cy/prism) (photo editor), [Frameline](https://github.com/Vakajank-cy/frameline) (video editor) |
+| For Windows and my home PC | [Amber](https://github.com/Vakajank-cy/amber) (Mac-style shell), [Keeper](https://github.com/Vakajank-cy/keeper) (backups), [Nova Setup](https://github.com/Vakajank-cy/nova-setup) (installer), [Control Center](https://github.com/Vakajank-cy/control-center) (home PC dashboard), [Veil](https://github.com/Vakajank-cy/veil) (VPN with ad blocker) |
+| Everyday apps | [Pigiau](https://github.com/Vakajank-cy/pigiau) (grocery prices), [Recall](https://github.com/Vakajank-cy/recall) (study flashcards), [LithuaniaTV](https://github.com/Vakajank-cy/LithuaniaTV) (TV and radio), [Wave](https://github.com/Vakajank-cy/Wave) (music player) |
+| Games | [Europos Keliai](https://github.com/Vakajank-cy/europos-keliai) (transport simulator), [Drąsiai](https://github.com/Vakajank-cy/drasiai) (Truth or Dare) |
+| Radio and stories | [10 FM](https://github.com/Vakajank-cy/10fm) (my radio station), [Room 404](https://github.com/Vakajank-cy/room-404) (light novel), [Depeche Mode Radio](https://github.com/Vakajank-cy/Depechemoderadio), Intelligent Stories (YouTube) |
 
 ## How it is built
 
