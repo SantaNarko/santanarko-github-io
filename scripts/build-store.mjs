@@ -51,7 +51,7 @@ function classify(assets, skip) {
   pick(/\.deb$/i).forEach((a) => add('linux', '.deb', a));
   pick(/linux.*\.(zip|tar\.gz)$/i).forEach((a) => add('linux', 'Archive', a));
   pick(/\.apk$/i).forEach((a) => add('android', 'APK', a));
-  pick(/\.ipa$/i).forEach((a) => add('ios', 'IPA', a));
+  pick(/\.ipa$/i).forEach((a) => add('ios', 'IPA (sideload)', a));
   pick(/\.html$/i).forEach((a) => add('web', 'Open in browser', a));
   return out;
 }

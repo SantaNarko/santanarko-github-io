@@ -51,7 +51,7 @@
    "en": "A transport simulator on a real map of Europe: trucks, buses, planes and ferries.",
    "lt": "Transporto simuliatorius tikrame Europos žemėlapyje: sunkvežimiai, autobusai, lėktuvai ir keltai.",
    "screenshot": "https://raw.githubusercontent.com/Vakajank-cy/europos-keliai/main/docs/driving.png"},
-  {"id": "drasiai", "repo": "drasiai", "name": "Drąsiai", "category": "games", "accent": "#ff4f8b",
+  {"id": "drasiai", "repo": "drasiai", "name": "Drąsiai", "category": "games", "accent": "#ff4f8b", "skip": "server",
    "en": "Truth or Dare and Spin the Bottle online with friends: join with a 4-letter code.",
    "lt": "Tiesa ar drąsa ir butelio sukimas internetu su draugais: prisijunk su 4 raidžių kodu."},
   {"id": "10fm", "repo": "10fm", "name": "10 FM", "category": "media", "accent": "#5e5ce6",

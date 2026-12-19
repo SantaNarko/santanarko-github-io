@@ -158,7 +158,8 @@ const size = (b) => !b ? '' : b > 1e9 ? (b / 1073741824).toFixed(1) + ' GB' : b 
 const desc = (a) => (lang === 'lt' ? a.lt : a.en) || a.en;
 const systems = (a) => [...new Set(a.downloads.map((d) => d.os))];
 /** the best file for this visitor, or a browser version, or nothing */
-const best = (a) => a.downloads.find((d) => d.os === OS) || a.downloads.find((d) => d.os === 'web') || null;
+// (on iPhone the browser version comes first: an .ipa file needs sideloading)
+const best = (a) => (OS === 'ios' && a.downloads.find((d) => d.os === 'web')) || a.downloads.find((d) => d.os === OS) || a.downloads.find((d) => d.os === 'web') || null;
 
 function getButton(a, blue) {
   const b = best(a);
